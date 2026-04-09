@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+body { background: #fcfcfc; color: #333; padding: 50px 0; }
+header { text-align: center; margin-bottom: 40px; }
+header h1 { font-size: 2.5rem; color: #222; }
+.underline { width: 80px; height: 4px; background: #c59d5f; margin: 10px auto; }
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 50px;
+}
+.filter-btn {
+    background: transparent;
+    border: 1px solid #c59d5f;
+    color: #c59d5f;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.filter-btn:hover {
+    background: #c59d5f;
+    color: white;
+}
+.menu-container {
+    width: 90vw;
+    max-width: 1170px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 40px;
+}
+.menu-item {
+    display: flex;
+    gap: 20px;
+    animation: fadeIn 0.5s ease;
+}
+.menu-item img {
+    width: 150px;
+    height: 100px;
+    object-fit: cover;
+    border: 3px solid #c59d5f;
+    border-radius: 8px;
+}
+.item-info header {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px dotted #888;
+    margin-bottom: 10px;
+}
+.price { color: #c59d5f; font-weight: bold; }
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

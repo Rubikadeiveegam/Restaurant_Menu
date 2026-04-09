@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Golden Plate | Gourmet Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Our Signature Menu</h1>
+        <div class="underline"></div>
+    </header>
+    <section class="filters">
+        <button class="filter-btn" onclick="filterMenu('all')">All</button>
+        <button class="filter-btn" onclick="filterMenu('breakfast')">Breakfast</button>
+        <button class="filter-btn" onclick="filterMenu('lunch')">Lunch</button>
+        <button class="filter-btn" onclick="filterMenu('dinner')">Dinner</button>
+    </section>
+    <main class="menu-container" id="menu-grid">
+                <article class="menu-item breakfast">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMuXpDtcbw3KCAG1xBDsSU5YUrQWl-6YoM5g&s" alt="pancakes">
+            <div class="item-info">
+                <header><h4>Classic Pancakes</h4> <span class="price">$12</span></header>
+                <p>Fluffy buttermilk pancakes served with maple syrup and fresh berries.</p>
+            </div>
+        </article>
+        <article class="menu-item breakfast">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwxJMhPldF01wY0m8DNS0ziM4A0kaXPyNFig&s" alt="egg-toast">
+            <div class="item-info">
+                <header><h4>Avocado Toast</h4> <span class="price">$14</span></header>
+                <p>Toasted sourdough with smashed avocado, poached eggs, and chili flakes.</p>
+            </div>
+        </article>
+        <article class="menu-item breakfast">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU7WzNi2-yTC7JIf5W319SECgCKuFjVWiIpw&s" alt="smoothie-bowl">
+            <div class="item-info">
+                <header><h4>Fruit & Nut Bowl</h4> <span class="price">$10</span></header>
+                <p>Greek yogurt topped with organic honey, granola, and seasonal tropical fruits.</p>
+            </div>
+        </article>
+        <article class="menu-item lunch">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSN6zgDZaTujBWlACFxX5mfzCcWHZ9vvoVj3g&s" alt="burger">
+            <div class="item-info">
+                <header><h4>Classic Burger</h4> <span class="price">$15</span></header>
+                <p>Juicy beef patty with cheddar cheese, lettuce, and our secret sauce.</p>
+            </div>
+        </article>
+        <article class="menu-item lunch">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7V4OpM54I0RHCUrZ4sveAewiyD-IrfzCemQ&s" alt="salad">
+            <div class="item-info">
+                <header><h4>Garden Fresh Salad</h4> <span class="price">$11</span></header>
+                <p>Mixed greens, cherry tomatoes, cucumbers, and balsamic vinaigrette.</p>
+            </div>
+        </article>
+        <article class="menu-item lunch">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYuoPX1vllmRX59xB9mden59aBnYLO8iypEA&s" alt="pizza">
+            <div class="item-info">
+                <header><h4>Margherita Pizza</h4> <span class="price">$18</span></header>
+                <p>Authentic thin-crust pizza with fresh mozzarella, basil, and tomato sauce.</p>
+            </div>
+        </article>
+        <article class="menu-item lunch">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjHpQE_f4I9H2TMoaVVdXf4TDlp8kPa7-JfQ&s" alt="sandwich">
+            <div class="item-info">
+                <header><h4>Club Sandwich</h4> <span class="price">$13</span></header>
+                <p>Triple-layered sandwich with grilled chicken, bacon, lettuce, and mayo.</p>
+            </div>
+        </article>
+        <article class="menu-item dinner">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLYeyxcAOnwL_R6tr3aC8hn1rYIKB7AXa4ZQ&s" alt="pasta">
+            <div class="item-info">
+                <header><h4>Pasta Carbonara</h4> <span class="price">$20</span></header>
+                <p>Creamy pasta with smoked pancetta, parmesan cheese, and black pepper.</p>
+            </div>
+        </article>
+        <article class="menu-item dinner">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_hta_NVK4pbuU7R-6RM-5i5gTK_OCi3zX-g&s" alt="salmon">
+            <div class="item-info">
+                <header><h4>Grilled Salmon</h4> <span class="price">$22</span></header>
+                <p>Fresh Atlantic salmon served with asparagus and lemon-butter sauce.</p>
+            </div>
+        </article>
+        <article class="menu-item dinner">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-R91W5K1fzNv96sYIUJeAnc6y0PCz22rVvQ&s" alt="lamb-chops">
+            <div class="item-info">
+                <header><h4>Herbed Lamb Chops</h4> <span class="price">$28</span></header>
+                <p>Tender lamb chops infused with rosemary, served with mashed sweet potatoes.</p>
+            </div>
+        </article>
+    </main>
+    <footer>
+       <center>
+        <p>&copy; 2024 The Golden Plate. All Rights Reserved.</p>
+        </center>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
